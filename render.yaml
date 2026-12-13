@@ -1,0 +1,23 @@
+# Render Blueprint: backend (API server)। तरीक़ा docs/RENDER.md में है।
+# sync: false वाले मान गुप्त हैं; Render के dashboard में ख़ुद भरें, यहाँ कभी न लिखें।
+services:
+  - type: web
+    name: samaj16kheda-api
+    runtime: node
+    plan: free
+    region: singapore
+    buildCommand: npm ci --omit=dev -w @samaj/server -w @samaj/shared
+    startCommand: npm start
+    healthCheckPath: /api/v1/health
+    envVars:
+      - { key: NODE_VERSION, value: "26.13.1" }
+      - { key: NODE_ENV, value: production }
+      - { key: AUTH_MODE, value: none }
+      - { key: LOGIN_METHODS, value: firebase }
+      - { key: FIREBASE_PROJECT_ID, value: samaj16kheda }
+      - { key: TRUST_PROXY, value: "1" }
+      - { key: MONGO_DB, value: samaj16kheda }
+      - { key: CLOUDINARY_FOLDER, value: samaj16kheda }
+      - { key: MONGO_URI, sync: false }
+      - { key: CLOUDINARY_URL, sync: false }
+      - { key: FIREBASE_SERVICE_ACCOUNT_JSON, sync: false }

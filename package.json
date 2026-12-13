@@ -1,0 +1,25 @@
+{
+  "name": "shaadiserver",
+  "private": true,
+  "type": "module",
+  "workspaces": [
+    "packages/*",
+    "server"
+  ],
+  "scripts": {
+    "dev": "npm run dev -w @samaj/server",
+    "start": "npm start -w @samaj/server",
+    "test": "npm test --workspaces --if-present",
+    "typecheck": "npm run typecheck --workspaces --if-present"
+  },
+  "engines": {
+    "node": ">=26"
+  },
+  "volta": {
+    "node": "26.13.1"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "typescript": "^7.0.2"
+  }
+}

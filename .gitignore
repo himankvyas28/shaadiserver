@@ -1,0 +1,13 @@
+node_modules/
+.env
+.env.*
+!.env.example
+dist/
+.expo/
+*.log
+
+uploads/
+
+# Firebase की गुप्त service account file
+firebase-service-account*.json
+*-firebase-adminsdk-*.json
