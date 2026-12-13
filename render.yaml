@@ -18,6 +18,7 @@ services:
       - { key: TRUST_PROXY, value: "1" }
       - { key: MONGO_DB, value: samaj16kheda }
       - { key: CLOUDINARY_FOLDER, value: samaj16kheda }
+      - { key: CORS_ORIGINS, value: "https://samaj16kheda-web.onrender.com" }
       - { key: MONGO_URI, sync: false }
       - { key: CLOUDINARY_URL, sync: false }
       - { key: FIREBASE_SERVICE_ACCOUNT_JSON, sync: false }

@@ -51,7 +51,7 @@ Render → आपकी service → **Connect** → **Outbound** में IP �
 
 ## 5. फिर APK
 
-`apps/mobile/eas.json` के `preview` और `production` में `EXPO_PUBLIC_API_URL` को `https://<आपका पता>.onrender.com/api/v1` करें, फिर [APK.md](APK.md) के क़दम।
+`apps/mobile/eas.json` में server का पता `https://samaj16kheda-api.onrender.com/api/v1` डला हुआ है। अब [APK.md](APK.md) के क़दम।
 
 ## ध्यान रखें
 
