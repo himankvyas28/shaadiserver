@@ -2,15 +2,15 @@
 
 Settings `render.yaml` में हैं (Singapore region, free plan)। गुप्त मान उसमें नहीं हैं, Render के dashboard में भरने होते हैं।
 
-## 1. Code GitHub पर (private)
+## 1. Code GitHub पर
 
-Backend का code `github.com/himankvyas28/shaadiserver` में रहता है (वेबसाइट `shadiweb` में, ऐप `shadimobile` में)। तीनों repository **Private** रखें।
+Backend का code `github.com/himankvyas28/shaadiserver` में रहता है (वेबसाइट `shadiweb` में, ऐप `shadimobile` में)। तीनों repository **public** हैं: code में कभी कोई password या key न लिखें।
 
 `C:\NagdaBsamaj` में बदलाव करने के बाद तीनों को update करने के लिए:
 
 ```powershell
 cd C:\NagdaBsamaj
-node scripts/publish-repos.mjs --push
+node scripts/publish-repos.mjs --push --allow-public
 ```
 
 `.env` और Firebase की service account file कभी upload नहीं होतीं; script push से पहले ये जाँचती भी है।
